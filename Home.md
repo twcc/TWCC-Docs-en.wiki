@@ -6,8 +6,11 @@
 
 - [0728 Kick-off](notes/0728)
 
-## W30 Target
+## Weekly Target
 
+> This will be in reversed ordered.
+
+### W30 
 - Learn what TWCC is!
 - Try to report your status before noon.
 
