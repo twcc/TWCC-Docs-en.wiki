@@ -3,7 +3,7 @@
 
 ## Meeting notes
 
-- [0802 Week 2 translation](notes/0802)
+- [0802 Week 2 translation](0802)
 - [0728 Kick-off](notes/0728)
 
 ## Weekly Target
