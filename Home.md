@@ -2,7 +2,7 @@
 
 
 ## Meeting notes
-
+- [0908 Week 36](Week36-0908)
 - [0831 Week 35](Week35-0831)
 - [0823 Week 34](Week34-0823)
 - [0818 Week 33](Week33-0818)
